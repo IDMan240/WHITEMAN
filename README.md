@@ -22,11 +22,5 @@ This project utilizes a **Client-Server Architecture** to ensure robust security
 * **Deployment:** Render (PaaS)
 * **API:** Paystack API
 
-## 📋 How to Run Locally
-1. Clone the repository: `git clone [your-repo-link]`
-2. Install dependencies: `npm install`
-3. Set your environment variables (PAYSTACK_SECRET_KEY) in a `.env` file.
-4. Start the server: `node server.js`
-
 ## 🔗 Live Demo
 [Link to your deployed Render URL here]
